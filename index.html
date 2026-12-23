@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#002654">
+<title>Pauldome Hospital – Care that starts on time</title>
+<meta name="description" content="Pauldome Hospital is a fictional specialist hospital: eight departments, ten doctors, online appointment booking, opening hours, FAQs and emergency contacts.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body id="top">
+<a class="visually-hidden-focusable" href="#main">Skip to content</a>
+
+<header class="nav-wrap"><nav class="navbar navbar-expand-lg pd-nav" aria-label="Main navigation"><div class="container">
+  <a class="navbar-brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#002654"/><path d="M9 26a11 11 0 0 1 22 0" fill="none" stroke="#6495ED" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="26" r="4" fill="#C8102E"/></svg>Pauldome</a>
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="nav">
+    <ul class="navbar-nav mx-lg-auto"><li class="nav-item"><a class="nav-link" href="#about">About</a></li><li class="nav-item"><a class="nav-link" href="#departments">Departments</a></li><li class="nav-item"><a class="nav-link" href="#doctors">Doctors</a></li><li class="nav-item"><a class="nav-link" href="#services">Services</a></li><li class="nav-item"><a class="nav-link" href="#hours">Hours</a></li><li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li><li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li></ul>
+    <a class="btn btn-red mag" href="#book">Book a visit</a>
+  </div>
+</div></nav></header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+  <div class="container position-relative"><div class="row align-items-end g-4">
+    <div class="col-lg-6 hero-t">
+      <span class="live" id="openNow" aria-live="polite"></span>
+      <h1 id="h1">Care that <em>starts on time.</em></h1>
+      <p class="lead-h">Eight specialties, a lab and imaging on one floor. Most new patients are seen within the week, by a doctor who knows their name.</p>
+      <div class="d-flex flex-wrap gap-2"><a class="btn btn-red btn-lg mag" href="#book">Book an appointment</a><a class="btn btn-ghost btn-lg" href="#doctors">Meet our doctors</a></div>
+      <div class="proof"><div class="stack" id="stack"></div><span>10 doctors across 8 specialties</span></div>
+    </div>
+    <div class="col-lg-6"><div class="stage"><div class="arch" id="heroAv"></div><div class="glass" id="heroCard"></div></div></div>
+  </div>
+  <div class="hchips" id="heroChips" role="group" aria-label="Choose a specialty"></div></div>
+</section>
+
+<div class="container"><figure class="band" id="band"><div class="bt"><h2>Healthcare that feels like family.</h2><p>One team, one record, from your first visit to your follow-up.</p><a class="btn btn-red" href="#book">Book a visit</a></div></figure></div>
+
+<section class="sec" id="about"><div class="container">
+  <div class="row g-4 align-items-end mb-4 rv"><div class="col-lg-7"><span class="eyebrow">About Pauldome</span><h2>Eight specialties sharing one floor, <em>one lab and one record.</em></h2></div>
+  <div class="col-lg-5"><p class="muted">Pauldome Hospital is a fictional hospital created for a training project. It was imagined so that seeing a specialist would stop meaning three buildings, three sets of forms and a month of waiting.</p></div></div>
+  <div class="trio rv"><div><span class="pill-s">About a minute on foot</span><h3>One floor</h3><p>Consulting rooms, imaging and the lab sit a short walk apart, so tests happen in the same visit.</p></div><div><span class="pill-s g">Results the next working day</span><h3>One lab</h3><p>Blood is drawn on the floor and goes straight into your record, read by your specialist.</p></div><div><span class="pill-s">Read by your whole team</span><h3>One record</h3><p>Every doctor reads the same notes, so you explain things once and nothing gets lost.</p></div></div>
+  <div class="row g-3 mt-3 rv" id="mosaic"></div>
+  <div class="row g-3 mt-3 rv" id="stats"><div class="col-6 col-md-3"><div class="stat"><b data-n="15">0</b><span>years serving patients</span></div></div><div class="col-6 col-md-3"><div class="stat"><b data-n="8">0</b><span>medical departments</span></div></div><div class="col-6 col-md-3"><div class="stat"><b data-n="10">0</b><span>specialist doctors</span></div></div><div class="col-6 col-md-3"><div class="stat"><b>24/7</b><span>emergency care</span></div></div></div>
+</div></section>
+
+<section class="sec alt" id="departments"><div class="container">
+  <div class="rv mb-4"><span class="eyebrow">Departments</span><h2>Choose a <em>specialty.</em></h2></div>
+  <div class="row row-cols-2 row-cols-md-4 g-3 rv" id="deptGrid"></div>
+</div></section>
+
+<section class="sec" id="doctors"><div class="container">
+  <div class="row g-3 align-items-end mb-3 rv"><div class="col-lg-7"><span class="eyebrow">Our doctors</span><h2>The people <em>you’ll see.</em></h2></div>
+  <div class="col-lg-5"><label for="dq" class="visually-hidden">Search doctors</label><input id="dq" class="form-control search" type="search" placeholder="Search by name or language" autocomplete="off"></div></div>
+  <div class="fchips" id="docChips" role="group" aria-label="Filter doctors by department"></div>
+  <p class="small muted my-2" id="docCount" aria-live="polite"></p>
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 g-3" id="docGrid"></div>
+</div></section>
+
+<section class="sec alt" id="services"><div class="container">
+  <div class="rv mb-4"><span class="eyebrow">Medical services</span><h2>Everything under <em>one roof.</em></h2></div>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-3 rv" id="svcGrid"></div>
+</div></section>
+
+<section class="steps" id="how"><div class="container">
+  <div class="rv mb-4"><span class="eyebrow light">How a visit works</span><h2 class="text-white">Four steps, <em class="lt">one afternoon.</em></h2></div>
+  <ol class="stp rv" id="stp"></ol>
+</div></section>
+
+<section class="sec book" id="book"><div class="container">
+  <div class="rv mb-4"><span class="eyebrow">Appointments</span><h2>Request a <em>visit.</em></h2><p class="muted mb-0">Demo booking for a fictional hospital. No real appointment is made and no data leaves your browser.</p></div>
+  <div class="row g-4 rv">
+    <div class="col-lg-7"><form class="bform" id="bf" novalidate aria-label="Appointment form">
+      <div class="row g-3">
+        <div class="col-md-6"><label class="form-label" for="bn">Patient name</label><input id="bn" class="form-control" autocomplete="name" placeholder="Jordan Ellis" maxlength="60"><div class="invalid-feedback" id="e-bn"></div></div>
+        <div class="col-md-6"><label class="form-label" for="bp">Phone</label><input id="bp" type="tel" class="form-control" autocomplete="tel" placeholder="0803 123 4567"><div class="invalid-feedback" id="e-bp"></div></div>
+        <div class="col-md-6"><label class="form-label" for="bd">Department</label><select id="bd" class="form-select"></select><div class="invalid-feedback" id="e-bd"></div></div>
+        <div class="col-md-6"><label class="form-label" for="bc">Doctor</label><select id="bc" class="form-select" disabled><option value="">Choose a department first</option></select><div class="invalid-feedback" id="e-bc"></div></div>
+        <div class="col-md-6"><label class="form-label" for="bt">Date</label><input id="bt" type="date" class="form-control"><div class="invalid-feedback" id="e-bt"></div></div>
+        <div class="col-md-6"><span class="form-label d-block">Quick pick</span><div class="qd" id="qd" aria-live="polite"><span class="muted small">Choose a doctor to see open days</span></div></div>
+        <div class="col-12"><span class="form-label d-block" id="slotL">Time</span><div class="slots" id="slots" role="radiogroup" aria-labelledby="slotL"><span class="muted small">Choose a doctor and a date to see times</span></div><div class="invalid-feedback" id="e-slot"></div></div>
+        <div class="col-12"><button class="btn btn-red btn-lg w-100 mag" id="bsub" type="submit">Request a visit</button><p class="small muted mt-2 mb-0">In an emergency, do not use this form. Call the emergency line below.</p></div>
+      </div>
+    </form></div>
+    <div class="col-lg-5"><div class="sumc" id="sum" aria-live="polite"></div>
+      <div class="mine mt-3"><h3 class="h6">Your appointments</h3><div id="mine"></div></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="hours"><div class="container"><div class="row g-3">
+  <div class="col-lg-6 rv"><div class="panel h-100"><span class="eyebrow">Opening hours</span><h2 class="h3 mb-3">When we’re <em>open.</em></h2><table class="table hrs"><caption class="visually-hidden">Opening hours</caption><tbody id="hrs"></tbody></table></div></div>
+  <div class="col-lg-6 rv"><div class="panel emerg h-100"><span class="eyebrow light">Emergency contact</span><h2 class="h3 mb-2 text-white">24 hours, <em class="lt">every day.</em></h2><p>If someone is struggling to breathe, bleeding heavily, unconscious or has chest pain, call now. Do not wait for an appointment.</p><a class="btn btn-red btn-lg mag" href="tel:08000000911">Call 0800 000 0911</a><ul class="elist"><li><b>Ambulance dispatch</b> 0800 000 0912</li><li><b>Emergency entrance</b> Gate B, Pauldome Close</li><li><b>Poison and overdose line</b> 0800 000 0913</li></ul><p class="small mb-0 opacity-75">Fictional numbers for a training project.</p></div></div>
+</div></div></section>
+
+<section class="sec alt" id="faq"><div class="container"><div class="row g-4">
+  <div class="col-lg-4 rv"><span class="eyebrow">FAQs</span><h2>Good <em>questions.</em></h2><p class="muted">Cannot find your answer? Send us a message below.</p></div>
+  <div class="col-lg-8 rv"><div class="accordion" id="acc"></div></div>
+</div></div></section>
+
+<section class="sec" id="contact"><div class="container"><div class="row g-4">
+  <div class="col-lg-5 rv"><span class="eyebrow">Contact</span><h2>Say <em>hello.</em></h2><ul class="cl"><li><b>Address</b>12 Pauldome Close, Ikeja, Lagos (fictional)</li><li><b>Phone</b><a href="tel:08000000100">0800 000 0100</a></li><li><b>Email</b><a href="mailto:hello@pauldome.example">hello@pauldome.example</a></li></ul><div class="map" role="img" aria-label="Stylised map showing the hospital location"><i></i></div></div>
+  <div class="col-lg-7 rv"><form class="bform" id="cf" novalidate aria-label="Contact form"><div class="row g-3">
+    <div class="col-md-6"><label class="form-label" for="cn">Your name</label><input id="cn" class="form-control" required minlength="3" autocomplete="name"><div class="invalid-feedback">Enter your name (at least 3 characters).</div></div>
+    <div class="col-md-6"><label class="form-label" for="ce">Email</label><input id="ce" type="email" class="form-control" required autocomplete="email"><div class="invalid-feedback">Enter a valid email address.</div></div>
+    <div class="col-12"><label class="form-label" for="cs">Topic</label><select id="cs" class="form-select" required><option value="">Choose one</option><option>Appointments</option><option>Test results</option><option>Billing and insurance</option><option>Feedback</option></select><div class="invalid-feedback">Choose a topic.</div></div>
+    <div class="col-12"><label class="form-label" for="cm">Message</label><textarea id="cm" class="form-control" rows="4" required minlength="10"></textarea><div class="invalid-feedback">Write at least 10 characters.</div></div>
+    <div class="col-12"><button class="btn btn-red btn-lg mag" type="submit">Send message</button></div></div></form></div>
+</div></div></section>
+</main>
+
+<footer class="foot"><div class="container"><div class="row g-4">
+  <div class="col-lg-4"><a class="navbar-brand text-white" href="#top">Pauldome</a><p class="mt-2">Specialist care, without the wait. A fictional hospital created for a training project.</p></div>
+  <div class="col-6 col-lg-2"><h4>Visit</h4><a href="#book">Book an appointment</a><a href="#doctors">Doctors</a><a href="#departments">Departments</a></div>
+  <div class="col-6 col-lg-3"><h4>Hospital</h4><a href="#about">About</a><a href="#services">Services</a><a href="#hours">Opening hours</a><a href="#faq">FAQs</a></div>
+  <div class="col-lg-3"><h4>Emergency</h4><a href="tel:08000000911" class="em">0800 000 0911</a><a href="#contact">Contact us</a></div>
+</div><p class="small mt-4 mb-1 opacity-75" id="credits"></p><p class="small mb-0 opacity-75">© 2026 Pauldome Hospital. Fictional data only; no real patient records. Not medical advice.</p></div></footer>
+
+<div class="modal fade" id="dm" tabindex="-1" aria-labelledby="dmT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header border-0"><h2 class="visually-hidden" id="dmT">Doctor profile</h2><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body pt-0" id="dmB"></div></div></div></div>
+<div class="modal fade" id="om" tabindex="-1" aria-labelledby="omT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content p-3"><div class="okc">✓</div><h2 class="h4 text-center" id="omT">Visit requested</h2><div id="omB"></div><div class="d-flex gap-2 justify-content-center mt-3 flex-wrap"><button class="btn btn-line" id="ics">Add to calendar</button><button class="btn btn-red" data-bs-dismiss="modal">Done</button></div></div></div></div>
+<div class="mbar d-lg-none"><a class="btn btn-line" href="tel:08000000911">Emergency</a><a class="btn btn-red" href="#book">Book a visit</a></div>
+<div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body" id="toastB"></div></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
